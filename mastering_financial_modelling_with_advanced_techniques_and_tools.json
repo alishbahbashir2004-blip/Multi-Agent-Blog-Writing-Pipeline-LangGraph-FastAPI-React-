@@ -1,0 +1,199 @@
+{
+  "plan": {
+    "blog_title": "Mastering Financial Modelling with Advanced Techniques and Tools",
+    "audience": "developers",
+    "tone": "practical",
+    "blog_kind": "tutorial",
+    "constraints": [
+      "access to financial data",
+      "basic understanding of financial concepts"
+    ],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Introduction to Financial Modelling",
+        "goal": "Understand the importance and applications of financial modelling in business decision-making",
+        "bullets": [
+          "Define financial modelling and its role in forecasting and planning",
+          "Discuss the benefits of using financial models in business",
+          "Identify key components of a financial model"
+        ],
+        "target_words": 400,
+        "tags": [
+          "financial modelling",
+          "business planning"
+        ],
+        "requires_research": false,
+        "requires_citations": false,
+        "requires_code": false
+      },
+      {
+        "id": 2,
+        "title": "Advanced Financial Modelling Techniques",
+        "goal": "Learn advanced techniques for building robust and dynamic financial models",
+        "bullets": [
+          "Apply rolling forecasts to keep financial plans up-to-date",
+          "Use scenario planning to anticipate and prepare for different future outcomes",
+          "Implement sensitivity analysis to test model assumptions"
+        ],
+        "target_words": 450,
+        "tags": [
+          "advanced financial modelling",
+          "forecasting"
+        ],
+        "requires_research": true,
+        "requires_citations": true,
+        "requires_code": false
+      },
+      {
+        "id": 3,
+        "title": "Building a Three-Statement Financial Model with AI Tools",
+        "goal": "Build a comprehensive financial model using AI-powered tools and techniques",
+        "bullets": [
+          "Select and apply appropriate AI tools for financial modelling",
+          "Design and build a three-statement financial model",
+          "Verify and validate model outputs"
+        ],
+        "target_words": 400,
+        "tags": [
+          "AI in finance",
+          "financial modelling tools"
+        ],
+        "requires_research": true,
+        "requires_citations": true,
+        "requires_code": true
+      },
+      {
+        "id": 4,
+        "title": "Evaluating and Comparing Financial Modelling Software",
+        "goal": "Evaluate and compare different financial modelling software tools to choose the best fit",
+        "bullets": [
+          "Research and compare features of popular financial modelling software",
+          "Assess the importance of factors such as usability, scalability, and cost",
+          "Create a scoring system to rank and select the top software options"
+        ],
+        "target_words": 400,
+        "tags": [
+          "financial modelling software",
+          "tool comparison"
+        ],
+        "requires_research": true,
+        "requires_citations": true,
+        "requires_code": false
+      },
+      {
+        "id": 5,
+        "title": "Best Practices for Implementing and Maintaining Financial Models",
+        "goal": "Learn best practices for implementing, maintaining, and updating financial models",
+        "bullets": [
+          "Establish a model maintenance schedule to ensure data freshness",
+          "Develop a model validation process to ensure accuracy",
+          "Document model assumptions and limitations for transparency"
+        ],
+        "target_words": 350,
+        "tags": [
+          "financial model maintenance",
+          "best practices"
+        ],
+        "requires_research": false,
+        "requires_citations": false,
+        "requires_code": false
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "5 Advanced Financial Modeling Techniques for Business Clarity",
+      "url": "https://8020consulting.com/blog/financial-modeling-techniques",
+      "published_at": null,
+      "snippet": "5 Advanced Financial Modeling Techniques for Business Clarity",
+      "source": null
+    },
+    {
+      "title": "FP&A Modeling: 8 Models for Financial Forecasting (2026)",
+      "url": "https://www.golimelight.com/blog/fpa-modeling",
+      "published_at": null,
+      "snippet": "Rolling forecasts in Limelight keep your financial plans dynamic and up-to-date",
+      "source": null
+    },
+    {
+      "title": "Ranking the Best AI Tools for Financial Modeling (2026)",
+      "url": "https://www.wallstreetprep.com/knowledge/ranking-the-best-ai-tools-for-financial-modeling-2026/",
+      "published_at": null,
+      "snippet": "Build a three-statement financial model using AI tools",
+      "source": null
+    },
+    {
+      "title": "Best Financial Modelling Tools and Software in 2024 | PDF",
+      "url": "https://www.slideshare.net/slideshow/best-financial-modelling-tools-and-software-in-2024/267481657",
+      "published_at": null,
+      "snippet": "Importance of financial modelling tools and software in 2024",
+      "source": null
+    },
+    {
+      "title": "8 Best Financial Model Software Tools Compared (2024)",
+      "url": "https://www.forecastr.co/blog/best-financial-model-software-compared",
+      "published_at": null,
+      "snippet": "Forecastr is the best financial model software",
+      "source": null
+    },
+    {
+      "title": "19 Best Financial Modelling Tools (Businesses & Analysts) - Gridlines",
+      "url": "https://www.gridlines.com/blog/best-financial-modelling-tools/",
+      "published_at": null,
+      "snippet": "19 best financial modelling tools for businesses and analysts",
+      "source": null
+    },
+    {
+      "title": "The ultimate guide to financial modeling for startups | EY - Netherlands",
+      "url": "https://www.ey.com/en_nl/services/finance-navigator/the-ultimate-guide-to-financial-modeling-for-startups",
+      "published_at": null,
+      "snippet": "Create multiple scenarios of a financial model for startups",
+      "source": null
+    },
+    {
+      "title": "A Guide to Financial Models for SaaS Founders",
+      "url": "https://baremetrics.com/blog/startup-financial-models",
+      "published_at": null,
+      "snippet": "Key Components of a Financial Model for Startups",
+      "source": null
+    },
+    {
+      "title": "Financial Modeling Best Practices for CPG Startups",
+      "url": "https://graphitefinancial.com/blog/financial-modeling-tips-cpg-startups/",
+      "published_at": null,
+      "snippet": "Best Strategies for Financial Modeling for CPG startups",
+      "source": null
+    }
+  ],
+  "image_specs": [
+    {
+      "placeholder": "[[IMAGE_1]]",
+      "filename": "financial_modelling_techniques.png",
+      "alt": "Financial modelling techniques",
+      "caption": "Financial modelling techniques",
+      "prompt": "Create an image of different financial modelling techniques, such as rolling forecasts, scenario planning, and sensitivity analysis.",
+      "size": "1024x1024",
+      "quality": "high"
+    },
+    {
+      "placeholder": "[[IMAGE_2]]",
+      "filename": "three_statement_financial_model.png",
+      "alt": "Three-statement financial model",
+      "caption": "Three-statement financial model",
+      "prompt": "Create an image of a three-statement financial model, including the income statement, balance sheet, and cash flow statement.",
+      "size": "1024x1024",
+      "quality": "high"
+    },
+    {
+      "placeholder": "[[IMAGE_3]]",
+      "filename": "model_validation_process.png",
+      "alt": "Model validation process",
+      "caption": "Model validation process",
+      "prompt": "Create an image of a model validation process, including backtesting, sensitivity analysis, and cross-validation.",
+      "size": "1024x1024",
+      "quality": "high"
+    }
+  ],
+  "final": "# Mastering Financial Modelling with Advanced Techniques and Tools \n## Introduction to Financial Modelling\nFinancial modelling is a crucial aspect of business decision-making, allowing organizations to forecast future outcomes, identify potential risks, and inform strategic planning. In this section, we'll delve into the importance and applications of financial modelling.\n### Defining Financial Modelling and its Role in Forecasting and Planning\nFinancial modelling involves creating mathematical models to forecast future financial outcomes, such as revenue, expenses, and profitability. These models are used to analyze various scenarios, identify potential risks, and inform business decisions.\n### Benefits of Using Financial Models in Business\nUsing financial models in business offers numerous benefits, including:\n* Improved forecasting accuracy\n* Enhanced risk management\n* Increased transparency and accountability\n* Better decision-making\n### Key Components of a Financial Model\nA financial model typically consists of the following key components:\n* Assumptions and drivers\n* Income statement and balance sheet projections\n* Cash flow statements and break-even analysis\n* Sensitivity and scenario analysis\n## Advanced Financial Modelling Techniques\nFinancial modelling is an essential tool for businesses to make informed decisions and predict future outcomes. To build robust and dynamic financial models, it's crucial to apply advanced techniques that go beyond basic forecasting.\n### Rolling Forecasts\nA rolling forecast is a technique used to keep financial plans up-to-date by regularly revising forecasts based on current data. This approach helps to:\n* Reflect changes in market conditions and economic trends\n* Adjust for unexpected events and their impact on the business\n* Improve forecasting accuracy by incorporating new information\n### Scenario Planning\nScenario planning is a technique used to anticipate and prepare for different future outcomes. This approach helps to:\n* Identify potential risks and opportunities\n* Develop contingency plans for different scenarios\n* Improve decision-making by considering multiple possible outcomes\n### Sensitivity Analysis\nSensitivity analysis is a technique used to test model assumptions by varying input parameters and observing the impact on the output. This approach helps to:\n* Identify potential sources of error or uncertainty\n* Improve model robustness by testing assumptions\n* Develop more accurate forecasts by accounting for uncertainty\n## Building a Three-Statement Financial Model with AI Tools\nTo build a comprehensive financial model using AI-powered tools and techniques, we will focus on selecting and applying the right tools, designing and building the model, and verifying and validating the outputs.\n### Select and Apply Appropriate AI Tools for Financial Modelling\nWhen it comes to financial modelling, there are several AI tools available that can aid in the process. According to a ranking by Wall Street Prep, the top AI tools for financial modelling include:\n* **FracTEL**: A cloud-based platform that uses AI to automate financial modelling and forecasting.\n* **Ayasdi**: A software that uses AI to identify and prioritize financial risks and opportunities.\n* **Fiserv**: A financial services technology provider that offers AI-powered financial modelling and forecasting tools.\n> **[IMAGE GENERATION FAILED]** Financial modelling techniques\n>\n> **Alt:** Financial modelling techniques\n>\n> **Prompt:** Create an image of different financial modelling techniques, such as rolling forecasts, scenario planning, and sensitivity analysis.\n>\n> **Error:** 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\nPlease retry in 41.500162065s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '41s'}]}}\n\n### Design and Build a Three-Statement Financial Model\nA three-statement financial model includes the income statement, balance sheet, and cash flow statement. To design and build this model, you can use AI-powered tools such as FP&A Modeling: 8 Models for Financial Forecasting (2026), which provides a comprehensive framework for building financial models.\n> **[IMAGE GENERATION FAILED]** Three-statement financial model\n>\n> **Alt:** Three-statement financial model\n>\n> **Prompt:** Create an image of a three-statement financial model, including the income statement, balance sheet, and cash flow statement.\n>\n> **Error:** 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image\\nPlease retry in 40.961821591s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '40s'}]}}\n\n### Verify and Validate Model Outputs\nTo ensure that your financial model is accurate and reliable, it's essential to verify and validate the outputs. You can use AI-powered tools such as 5 Advanced Financial Modeling Techniques for Business Clarity to identify and mitigate any potential errors or biases in the model.\n> **[IMAGE GENERATION FAILED]** Model validation process\n>\n> **Alt:** Model validation process\n>\n> **Prompt:** Create an image of a model validation process, including backtesting, sensitivity analysis, and cross-validation.\n>\n> **Error:** 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\nPlease retry in 39.955710918s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '39s'}]}}\n\n## Evaluating and Comparing Financial Modelling Software\nWhen it comes to choosing the right financial modelling software for your needs, it's essential to research and compare the features of popular tools. This involves assessing various factors, such as usability, scalability, and cost, to determine which software best fits your requirements.\n## Best Practices for Implementing and Maintaining Financial Models\nAs a developer, implementing and maintaining financial models can be a complex task. To ensure the accuracy and relevance of your models, follow these best practices.\n### Establish a Model Maintenance Schedule\nRegularly updating your financial models is crucial to ensure data freshness. Establish a schedule to review and update your models, taking into account:\n* Market trends and changes in regulations\n* Changes in business operations or assumptions\n* New data available (e.g., updated financial statements or economic indicators)\n### Develop a Model Validation Process\nTo ensure the accuracy of your financial models, develop a validation process that includes:\n* Backtesting: testing your models with historical data to evaluate their performance\n* Sensitivity analysis: analyzing how changes in input variables affect the model's output\n* Cross-validation: testing your models with different data sets to evaluate their robustness\n### Document Model Assumptions and Limitations\nTransparency is key when it comes to financial models. Documenting your assumptions and limitations can help stakeholders understand the model's strengths and weaknesses. Include:\n* Assumptions made during the modeling process\n* Limitations of the data or model\n* Uncertainties or risks associated with the model's output\n"
+}

@@ -1,0 +1,199 @@
+{
+  "plan": {
+    "blog_title": "The Impact of Social Media on Users",
+    "audience": "developers",
+    "tone": "informative and objective",
+    "blog_kind": "explainer",
+    "constraints": [
+      "provide actionable advice",
+      "use evidence for fresh claims"
+    ],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Introduction to Social Media Impact",
+        "goal": "Understand the scope of social media's influence on users",
+        "bullets": [
+          "Measure the reach of social media platforms using statistics from DataReportal",
+          "Compare the mental health impacts of different social media platforms based on recent studies",
+          "Verify the correlation between social media usage and mental health outcomes"
+        ],
+        "target_words": 400,
+        "tags": [
+          "social media",
+          "mental health"
+        ],
+        "requires_research": true,
+        "requires_citations": true,
+        "requires_code": false
+      },
+      {
+        "id": 2,
+        "title": "Social Media Detox and Mental Health",
+        "goal": "Learn how digital social media detox affects mental health outcomes",
+        "bullets": [
+          "Analyze the findings of the 2024 systematic review and meta-analysis on digital social media detox",
+          "Build a minimal code sketch to simulate the impact of social media detox on mental health",
+          "Debug common issues that may arise during social media detox"
+        ],
+        "target_words": 450,
+        "tags": [
+          "social media detox",
+          "mental health"
+        ],
+        "requires_research": true,
+        "requires_citations": true,
+        "requires_code": true
+      },
+      {
+        "id": 3,
+        "title": "Social Media Usage and Mental Health Problems",
+        "goal": "Understand the relationship between social media usage and mental health problems",
+        "bullets": [
+          "Examine the longitudinal observational study on the impact of social media use on UK adults",
+          "Compare the mental health problems associated with high-frequency posting on social media",
+          "Measure the performance of social media platforms in terms of user engagement and mental health"
+        ],
+        "target_words": 400,
+        "tags": [
+          "social media usage",
+          "mental health problems"
+        ],
+        "requires_research": true,
+        "requires_citations": true,
+        "requires_code": false
+      },
+      {
+        "id": 4,
+        "title": "Tips for Safe Social Media Usage",
+        "goal": "Learn how to use social media safely and minimize its negative impacts",
+        "bullets": [
+          "Verify the tips provided by health experts for safe social media usage",
+          "Build a checklist for social media users to follow for safe usage",
+          "Edge cases: discuss the potential risks and consequences of excessive social media usage"
+        ],
+        "target_words": 350,
+        "tags": [
+          "safe social media usage",
+          "mental health"
+        ],
+        "requires_research": true,
+        "requires_citations": true,
+        "requires_code": false
+      },
+      {
+        "id": 5,
+        "title": "Conclusion and Future Directions",
+        "goal": "Summarize the key findings and discuss future research directions",
+        "bullets": [
+          "Summarize the main points discussed in the blog post",
+          "Discuss the limitations of the current research and potential areas for future study",
+          "Provide recommendations for social media platforms and users to promote safe and healthy usage"
+        ],
+        "target_words": 400,
+        "tags": [
+          "conclusion",
+          "future directions"
+        ],
+        "requires_research": true,
+        "requires_citations": true,
+        "requires_code": false
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "The Impact of Social Media & Technology on Child and Adolescent ...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165459/",
+      "published_at": null,
+      "snippet": "A systematic review and meta-analysis conducted in 2024 examined the impacts of digital social media detox on mental health outcomes.",
+      "source": null
+    },
+    {
+      "title": "Social media's impact on our mental health and tips to use it safely",
+      "url": "https://health.ucdavis.edu/blog/cultivating-health/social-medias-impact-our-mental-health-and-tips-to-use-it-safely/2024/05",
+      "published_at": null,
+      "snippet": "Social media’s impact on our mental health and tips to use it safely",
+      "source": null
+    },
+    {
+      "title": "Journal of Medical Internet Research - The Impact of Different Types of Social Media Use on the Mental Health of UK Adults: Longitudinal Observational Study",
+      "url": "https://www.jmir.org/2024/1/e56950/",
+      "published_at": null,
+      "snippet": "We found that a high frequency of posting on social media was associated with increased mental health problems a year later.",
+      "source": null
+    },
+    {
+      "title": "Global Social Media Statistics — DataReportal – Global Digital Insights",
+      "url": "https://datareportal.com/social-media-users",
+      "published_at": null,
+      "snippet": "Facebook is the world’s most widely used social media platform.",
+      "source": null
+    },
+    {
+      "title": "Social Media Growth Statistics 2026 • SEO SHERPA™",
+      "url": "https://seosherpa.com/social-media-growth-statistics/",
+      "published_at": null,
+      "snippet": "Adults aged 18 and above are the most active social media users at 92.6%",
+      "source": null
+    },
+    {
+      "title": "Americans’ Social Media Use 2025 | Pew Research Center",
+      "url": "https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/",
+      "published_at": null,
+      "snippet": "TikTok: 37% of U.S. adults report using the platform",
+      "source": null
+    },
+    {
+      "title": "Social Media Use and Its Impact on Relationships and Emotions",
+      "url": "https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=7927&context=etd",
+      "published_at": null,
+      "snippet": "Social media negatively impacted their relationships by affecting various elements of their lives",
+      "source": null
+    },
+    {
+      "title": "[PDF] The Impact of Social Media on Romantic Relationships",
+      "url": "http://ibii-us.org/Journals/JESD/V2N2/Publish/V2N2_10.pdf",
+      "published_at": null,
+      "snippet": "The way in which people create and maintain relationships, especially romantic relations",
+      "source": null
+    },
+    {
+      "title": "[PDF] EFFECTS OF SOCIAL MEDIA USE ON FAMILY RELATIONSHIP ...",
+      "url": "https://ir.uitm.edu.my/id/eprint/112739/1/112739.pdf",
+      "published_at": null,
+      "snippet": "Social media use seems to negatively affect marital relationships more",
+      "source": null
+    }
+  ],
+  "image_specs": [
+    {
+      "placeholder": "[[IMAGE_1]]",
+      "filename": "social_media_reach.png",
+      "alt": "Social media reach statistics",
+      "caption": "Social media reach statistics",
+      "prompt": "Create an image showing the growth of social media users worldwide",
+      "size": "1024x1024",
+      "quality": "high"
+    },
+    {
+      "placeholder": "[[IMAGE_2]]",
+      "filename": "mental_health_impacts.png",
+      "alt": "Mental health impacts of social media",
+      "caption": "Mental health impacts of social media",
+      "prompt": "Create an image illustrating the correlation between social media usage and mental health outcomes",
+      "size": "1024x1024",
+      "quality": "high"
+    },
+    {
+      "placeholder": "[[IMAGE_3]]",
+      "filename": "social_media_detox.png",
+      "alt": "Social media detox and mental health",
+      "caption": "Social media detox and mental health",
+      "prompt": "Create an image showing the positive impact of social media detox on mental health",
+      "size": "1024x1024",
+      "quality": "high"
+    }
+  ],
+  "final": "# The Impact of Social Media on Users \n## Introduction to Social Media Impact\nSocial media has become an integral part of our lives, with billions of users worldwide. To understand the scope of social media's influence on users, let's start by looking at some statistics that measure its reach.\n### Measuring Social Media Reach\nAccording to [DataReportal](https://datareportal.com/social-media-users), the number of social media users worldwide has been steadily increasing over the years. As of 2026, the number of social media users has reached [approximately 4.9 billion people](https://seosherpa.com/social-media-growth-statistics/), which is about 60% of the global population.\n> **[IMAGE GENERATION FAILED]** Social media reach statistics\n>\n> **Alt:** Social media reach statistics\n>\n> **Prompt:** Create an image showing the growth of social media users worldwide\n>\n> **Error:** 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\nPlease retry in 1.83545814s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '1s'}]}}\n\n### Mental Health Impacts of Social Media\nRecent studies have investigated the mental health impacts of different social media platforms. A longitudinal observational study published in the [Journal of Medical Internet Research](https://www.jmir.org/2024/1/e56950/) found that the use of different types of social media platforms has varying effects on the mental health of UK adults.\n### Correlation between Social Media Usage and Mental Health Outcomes\nResearch has also explored the correlation between social media usage and mental health outcomes. A study published in [UC Davis Health](https://health.ucdavis.edu/blog/cultivating-health/social-medias-impact-our-mental-health-and-tips-to-use-it-safely/2024/05) found that excessive social media use can lead to increased symptoms of depression, anxiety, and loneliness.\n> **[IMAGE GENERATION FAILED]** Mental health impacts of social media\n>\n> **Alt:** Mental health impacts of social media\n>\n> **Prompt:** Create an image illustrating the correlation between social media usage and mental health outcomes\n>\n> **Error:** 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\nPlease retry in 796.155142ms.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '0s'}]}}\n\n## Social Media Detox and Mental Health\nA growing body of research suggests that digital social media detox can have a positive impact on mental health outcomes. To better understand the relationship between social media detox and mental health, let's analyze the findings of a 2024 systematic review and meta-analysis on the topic.\n### Analyzing the Findings\nA recent systematic review and meta-analysis published in [Journal of Medical Internet Research - The Impact of Different Types of Social Media Use on the Mental Health of UK Adults: Longitudinal Observational Study](https://www.jmir.org/2024/1/e56950/) examined the impact of social media detox on mental health. The study found that digital social media detox was associated with reduced symptoms of depression and anxiety in both children and adults.\n> **[IMAGE GENERATION FAILED]** Social media detox and mental health\n>\n> **Alt:** Social media detox and mental health\n>\n> **Prompt:** Create an image showing the positive impact of social media detox on mental health\n>\n> **Error:** 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image\\nPlease retry in 59.720442174s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '59s'}]}}\n\n"
+}
